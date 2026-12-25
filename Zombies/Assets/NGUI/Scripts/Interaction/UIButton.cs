@@ -78,5 +78,5 @@ public class UIButton : UIButtonColor
 				tc.enabled = false;
 			}
 		}
-	}
+	}	
 }
